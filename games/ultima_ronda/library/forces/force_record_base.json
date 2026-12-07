@@ -1,0 +1,2669 @@
+[
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 6,
+        "bookIds": [
+            6,
+            131,
+            230,
+            417,
+            857,
+            980
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 17,
+        "bookIds": [
+            7,
+            78,
+            118,
+            222,
+            289,
+            318,
+            500,
+            515,
+            565,
+            601,
+            630,
+            697,
+            746,
+            756,
+            826,
+            862,
+            930
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 24,
+        "bookIds": [
+            16,
+            37,
+            77,
+            84,
+            121,
+            238,
+            253,
+            295,
+            302,
+            350,
+            394,
+            399,
+            491,
+            533,
+            573,
+            644,
+            677,
+            793,
+            818,
+            836,
+            854,
+            905,
+            921,
+            982
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 34,
+        "bookIds": [
+            20,
+            46,
+            51,
+            81,
+            128,
+            183,
+            231,
+            239,
+            241,
+            246,
+            267,
+            287,
+            307,
+            328,
+            348,
+            453,
+            477,
+            517,
+            528,
+            538,
+            559,
+            614,
+            695,
+            712,
+            715,
+            756,
+            786,
+            810,
+            818,
+            876,
+            889,
+            907,
+            948,
+            984
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 10,
+        "bookIds": [
+            20,
+            112,
+            120,
+            136,
+            240,
+            296,
+            538,
+            558,
+            712,
+            999
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            27,
+            786
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 11,
+        "bookIds": [
+            31,
+            131,
+            230,
+            538,
+            684,
+            700,
+            721,
+            770,
+            807,
+            880,
+            980
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 22,
+        "bookIds": [
+            33,
+            41,
+            72,
+            135,
+            305,
+            311,
+            329,
+            355,
+            385,
+            408,
+            516,
+            614,
+            667,
+            685,
+            774,
+            794,
+            810,
+            851,
+            884,
+            886,
+            896,
+            929
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 4,
+        "bookIds": [
+            34,
+            644,
+            667,
+            744
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 17,
+        "bookIds": [
+            35,
+            117,
+            270,
+            314,
+            364,
+            479,
+            522,
+            528,
+            610,
+            663,
+            668,
+            697,
+            717,
+            786,
+            795,
+            811,
+            956
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 3,
+        "bookIds": [
+            45,
+            461,
+            476
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            48
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            50,
+            237
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 4,
+        "bookIds": [
+            73,
+            148,
+            418,
+            543
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 7,
+        "bookIds": [
+            73,
+            458,
+            529,
+            570,
+            670,
+            770,
+            788
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "5"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            77
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            78,
+            881
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "L1"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            78,
+            531
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            82,
+            389
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "L1"
+            }
+        ],
+        "timesTriggered": 4,
+        "bookIds": [
+            82,
+            286,
+            447,
+            513
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            84,
+            707
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            87
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "10"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            107
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            133
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L1"
+            }
+        ],
+        "timesTriggered": 5,
+        "bookIds": [
+            134,
+            164,
+            422,
+            815,
+            967
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 7,
+        "bookIds": [
+            169,
+            246,
+            405,
+            481,
+            533,
+            560,
+            656
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            184
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            184
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "7"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            184
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            220,
+            353
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            230,
+            543
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "25"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            238
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "5"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            239
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 5,
+        "bookIds": [
+            256,
+            404,
+            650,
+            788,
+            906
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 3,
+        "bookIds": [
+            280,
+            418,
+            614
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            311,
+            375
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            322,
+            417
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "50"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            351
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 4,
+        "bookIds": [
+            353,
+            365,
+            750,
+            766
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            353,
+            752
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L1"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            365,
+            669
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            365
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            377,
+            988
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "5"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            416
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "53"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            436
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "53"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            436
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            447
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 3,
+        "bookIds": [
+            449,
+            847,
+            857
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            461
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "scatter"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "62"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "62"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "87"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "87"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "87"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "90"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "97"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            477
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            501,
+            700
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            501,
+            511
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            519,
+            969
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            529,
+            788
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            537
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "1"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            554,
+            788
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 6,
+        "bookIds": [
+            570,
+            596,
+            738,
+            774,
+            921,
+            987
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            579
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            582
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "scatter"
+            }
+        ],
+        "timesTriggered": 4,
+        "bookIds": [
+            645,
+            648,
+            665,
+            925
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            645
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            645
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            645
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            645
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "6"
+            },
+            {
+                "name": "symbol",
+                "value": "H3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            645
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "20"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            645,
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "15"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            648
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "17"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            648
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "17"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            648
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 3,
+        "bookIds": [
+            662,
+            865,
+            927
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            662
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "17"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "20"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "20"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "20"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "22"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "30"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "30"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "30"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "33"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "33"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "33"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "freegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "33"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            665
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "14"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            701
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 2,
+        "bookIds": [
+            715,
+            744
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "5"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "L4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            821
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 3,
+        "bookIds": [
+            821,
+            835,
+            992
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "5"
+            },
+            {
+                "name": "symbol",
+                "value": "H2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            830
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "L3"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            854
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "3"
+            },
+            {
+                "name": "mult",
+                "value": "3"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            871
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "5"
+            },
+            {
+                "name": "mult",
+                "value": "2"
+            },
+            {
+                "name": "symbol",
+                "value": "H1"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            878
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "4"
+            },
+            {
+                "name": "symbol",
+                "value": "H4"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            881
+        ]
+    },
+    {
+        "search": [
+            {
+                "name": "gametype",
+                "value": "basegame"
+            },
+            {
+                "name": "kind",
+                "value": "4"
+            },
+            {
+                "name": "mult",
+                "value": "12"
+            },
+            {
+                "name": "symbol",
+                "value": "L2"
+            }
+        ],
+        "timesTriggered": 1,
+        "bookIds": [
+            969
+        ]
+    }
+]

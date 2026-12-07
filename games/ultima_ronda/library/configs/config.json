@@ -1,0 +1,68 @@
+{
+    "workingName": "\u00daltima Ronda",
+    "frontendConfig": {
+        "file": "fe_config.json",
+        "sha256": "5105b0a8a8693f56f704b58e819f92cc1f925b1e16e54d67767b36156a654768"
+    },
+    "gameID": "ultima_ronda",
+    "rtp": 96.2,
+    "betDenomination": 1000,
+    "minDenomination": 10,
+    "providerNumber": 0,
+    "standardForceFile": {
+        "file": "force.json",
+        "sha256": "2c9985e7af04c4b2b548ba1b7a7af8468cecf5181da3baf89139c4cd722d9ce9"
+    },
+    "bookShelfConfig": [
+        {
+            "name": "base",
+            "tables": [
+                {
+                    "file": "lookUpTable_base_0.csv",
+                    "sha256": "833b0448cff36ee7fa39a60b9643c8a13db2c98e6850c59c922417e58674814c"
+                }
+            ],
+            "cost": 1.0,
+            "rtp": 0.962,
+            "std": 10.17,
+            "bookLength": 1000,
+            "feature": true,
+            "autoEndRoundDisabled": false,
+            "buyBonus": false,
+            "maxWin": 10000,
+            "booksFile": {
+                "file": "books_base.jsonl.zst",
+                "sha256": "e2a1f8e584d3a0fa80e9b42d7e70c6432b5bbbf31a7aac7a33949a1b223d1ac3"
+            },
+            "forceFile": {
+                "file": "force_record_base.json",
+                "sha256": "0f8f0f5ea1633a7f603f2c93a8ffbdbe86eb2208a3a2b59283198b32c8c81f33"
+            }
+        },
+        {
+            "name": "bonus",
+            "tables": [
+                {
+                    "file": "lookUpTable_bonus_0.csv",
+                    "sha256": "960178aa0516dd592d81750c7fee2c2a769c45bd5648941f102448e8112b5915"
+                }
+            ],
+            "cost": 100.0,
+            "rtp": 0.962,
+            "std": 0.87,
+            "bookLength": 1000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 10000,
+            "booksFile": {
+                "file": "books_bonus.jsonl.zst",
+                "sha256": "033379b0c545aef8988fc4f29adcf6a2184c279c12da86f54d26eb1c8e23df38"
+            },
+            "forceFile": {
+                "file": "force_record_bonus.json",
+                "sha256": "e0d287f2e7ae69fb3d949d3dd8dc57e6234ba1fd6ecd1fba41e97aed5e9a4c8f"
+            }
+        }
+    ]
+}
