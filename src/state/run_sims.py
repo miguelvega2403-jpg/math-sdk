@@ -266,6 +266,14 @@ def run_multi_process_sims(
             for process in processes:
                 process.join()
             print("Finished joining threads.")
+            failed_workers = [
+                (thread, process.exitcode)
+                for thread, process in enumerate(processes)
+                if process.exitcode != 0
+            ]
+            if failed_workers:
+                manager.shutdown()
+                raise RuntimeError(f"Simulation workers failed for {betmode}: {failed_workers}")
             gamestate.combine(all_betmode_configs, betmode)
             gamestate.get_betmode(betmode).lock_force_keys()
             manager.shutdown()
