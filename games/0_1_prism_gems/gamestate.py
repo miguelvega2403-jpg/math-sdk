@@ -1,4 +1,4 @@
-"""Simulation flow for Mi Juego Cluster."""
+"""Simulation flow for Prism Gems."""
 
 from game_events import update_grid_mult_event
 from game_override import GameStateOverride

@@ -1,4 +1,4 @@
-"""Tests for Mi Juego Cluster's multiplier spots."""
+"""Tests for Prism Gems' multiplier spots."""
 
 import sys
 from pathlib import Path
@@ -8,7 +8,7 @@ from src.calculations.cluster import Cluster
 from src.calculations.symbol import SymbolStorage
 from src.state.books import Book
 
-GAME_DIR = Path(__file__).resolve().parents[2] / "games" / "0_1_mi_juego_cluster"
+GAME_DIR = Path(__file__).resolve().parents[2] / "games" / "0_1_prism_gems"
 sys.path.insert(0, str(GAME_DIR))
 
 from game_executables import GameExecutables

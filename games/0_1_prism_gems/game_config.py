@@ -1,4 +1,4 @@
-"""Configuration for the Mi Juego Cluster slot game."""
+"""Configuration for the Prism Gems slot game."""
 
 import os
 
@@ -19,10 +19,10 @@ class GameConfig(Config):
 
     def __init__(self):
         super().__init__()
-        self.game_id = "0_1_mi_juego_cluster"
+        self.game_id = "0_1_prism_gems"
         self.provider_number = 0
-        self.working_name = "Mi Juego Cluster"
-        self.game_name = "mi_juego_cluster"
+        self.working_name = "Prism Gems"
+        self.game_name = "Prism Gems"
         self.wincap = 5000.0
         self.win_type = "cluster"
         self.rtp = 0.96

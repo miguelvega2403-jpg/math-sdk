@@ -1,4 +1,4 @@
-Mi Juego Cluster
+Prism Gems
 ================
 
 Board and wins
@@ -27,7 +27,7 @@ until that bonus round ends.
 Free spins and modes
 --------------------
 Three to seven Scatters award free spins; the same counts can retrigger them
-during the feature. The base mode costs 1x. The bonus mode is a 100x free-spin
+during the feature. The base mode costs 1x. The bonus mode is a 25x free-spin
 purchase. Both modes are configured with a 96.0% RTP target and a 5000x win
 cap. The configured RTP is an optimization target and must be verified using
 the generated, optimized lookup tables.
